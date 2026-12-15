@@ -1,0 +1,48 @@
+@font-face {
+	font-family: "Victor Mono";
+	src: url("/fonts/Victor_Mono/VictorMono-VariableFont_wght.ttf")
+		format("truetype");
+	font-weight: 100 700;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: "Victor Mono";
+	src: url("/fonts/Victor_Mono/VictorMono-Italic-VariableFont_wght.ttf")
+		format("truetype");
+	font-weight: 100 700;
+	font-style: italic;
+	font-display: swap;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-family: "Victor Mono";
+}
+
+h1 {
+	font-weight: 700;
+}
+
+body {
+	width: 70%;
+	margin-left: 1rem;
+	font-family:
+		-apple-system, blinkmacsystemfont, "hiragino sans",
+		"hiragino kaku gothic pron", "noto sans jp", "noto sans", "segoe ui",
+		"yu gothic ui", "meiryo", system-ui, sans-serif;
+}
+
+ul {
+	li {
+		a {
+			font-family: "Victor Mono";
+			font-size: 1.2rem;
+			font-weight: bold;
+		}
+	}
+}
